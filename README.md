@@ -15,7 +15,10 @@ Miracast receiver, which is why the stock screen-cast on a Realme phone never fi
 | Name | Package | State |
 |---|---|---|
 | ToshibaCast | `com.vinayak.toshibacast` | first working build, `app-debug.apk`, ~5.7 MB |
-| Castiv | `com.vinayak.castiv` (planned) | final name; the rebrand to v3.8 was agreed but never completed |
+| Castiv | `com.aether.castiv` | final name **and** final package namespace |
+
+Package naming for all Aether Android projects: **`com.aether.<app>`** — never `com.vinayak.*` again. Applied here on
+the first import of the source.
 
 The previous build host was lost, so the source is being restored from the last known good copy. Until that
 import lands this repository carries only this note.
