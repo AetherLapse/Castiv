@@ -1,6 +1,6 @@
 # Decompiled source — provenance and limits
 
-This folder is **recovered from a binary**, not the original tree. Read this before touching anything.
+Everything here is **recovered from a binary**, not the original tree. Read this before touching anything.
 
 ## How it was made
 
@@ -9,9 +9,9 @@ jadx 1.5.7 -d out --no-debug-info -j 2 app-debug.apk
 ```
 
 - Input: `app-debug.apk`, 5.7 MB, the last working Castiv build
-- `AndroidManifest.xml` here is decoded from the binary — it is valid XML but its comments are gone
+- `AndroidManifest.xml` is decoded from the binary — it is valid XML but its comments are gone
 - `res/` is the compiled resource set, decoded back to individual files (layouts, drawables, strings, values)
-- `src/` is the app's own classes only; library code (androidx, kotlin stdlib, DTD) was left out
+- `src/` holds the app's own classes only; library code (androidx, kotlin stdlib, DTD) was left out
 
 ## What is here
 

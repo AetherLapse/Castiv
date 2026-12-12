@@ -25,10 +25,10 @@ the first import of the source.
 The build host that held the original tree is gone, so the source here was **recovered from the last APK**
 (`app-debug.apk`, 5.7 MB) with jadx 1.5.7:
 
-- `decompiled/src/com/vinayak/toshibacast/` — the app's own 10 classes in decompiled Java
-- `decompiled/res/` — decoded resources (layouts, drawables, values)
-- `decompiled/AndroidManifest.xml` — decoded manifest
-- **`decompiled/NOTES.md` — read this before touching anything**; it lists what recovered and what did not
+- `src/com/vinayak/toshibacast/` — the app's own 10 classes, recovered as Java
+- `res/` — resources (layouts, drawables, values)
+- `AndroidManifest.xml` — the app manifest
+- **`NOTES.md` — read this before touching anything**; it lists what recovered and what did not
 
 That is reference source, not a buildable project: the original was Kotlin, there is no Gradle scaffold, and decompiler
 artefacts still need fixing. The APK itself is attached to the `v1.0-recovered` release.
