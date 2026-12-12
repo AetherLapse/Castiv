@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ImageButton xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/bubbleBtn"
+    android:background="@drawable/bg_overlay_bubble"
+    android:padding="14dp"
+    android:layout_width="54dp"
+    android:layout_height="54dp"
+    android:src="@drawable/ic_tv_light"
+    android:contentDescription="@string/app_name"
+    android:elevation="10dp"/>
